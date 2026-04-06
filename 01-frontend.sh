@@ -28,9 +28,9 @@ tar xzf /tmp/frontend.tar.gz &>>$OUTPUT
 echo Status $?
 
 echo -e "${YC} Build Frontend code  ${NC}"
-cd /tmp/frontend
-npm ci
-npm run build
+cd /tmp/frontend &>>$OUTPUT
+npm ci  &>>$OUTPUT
+npm run build  &>>$OUTPUT
 echo Status $?
 
 echo -e "${YC} Update Frontend code  ${NC}"
